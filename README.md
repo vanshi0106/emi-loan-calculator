@@ -70,3 +70,12 @@ where `P` = principal, `r` = monthly interest rate (annual rate ÷ 12 ÷ 100),
 `n` = number of monthly installments. The amortization schedule then walks
 month by month, splitting each EMI into interest (on the remaining balance)
 and principal, until the balance reaches zero.
+
+
+
+### Hi, I'm Vanshika 👋
+
+Web developer exploring frontend + full-stack projects.
+
+**Featured project**
+🔗 [EMI / Loan Calculator](https://emi-loan-calculator-five.vercel.app) — a free tool to calculate EMI, total interest, and full repayment schedule for any loan. [Source](https://github.com/vanshi0106/emi-loan-calculator)
